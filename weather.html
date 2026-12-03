@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Weather Dashbord</title>
+    <link rel="stylesheet" href="weather.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="main">
+            <h1 class="head"> Weather Dashbord </h1>
+            <button id="theambtn">🌙 Dark</button>
+        </div>
+        <div class="section2">
+            <input type="text" id="cityinput" placeholder="Enter your city">
+            <button id="searchbtn">search...</button>
+        </div>
+
+        <div class="section1">
+
+
+            <div class="weather-card" id="weathercard">
+                <h2 id="cityname" class="a">City Name</h2>
+                <h1 class="a"><span id="temperature">--</span> °C</h1>
+                <h3 id="description" class="a">Weather Description</h3>
+
+                <div class="weather-details">
+                    <h3>Today's Weather Details</h3>
+                    <h3 class="a">Feels Like: <span id="feelslike">--</span> °C</h3>
+                    <h3 class="a">Humidity: <span id="humidity">--</span> %</h3>
+                    <h3 class="a">Wind Speed: <span id="windspeed">--</span> m/s</h3>
+
+
+                </div>
+
+                <button id="favoratbtn">
+                    Add to Favorites
+                </button>
+                <p id="errormsg" class="error"></p>
+
+
+
+
+            </div>
+        </div>
+        <div class="favorites-section">
+            <h2> My Fvorates</h2>
+            <button id="refreshbtn">🔄 Refresh</button>
+            <div id="favorateslist"></div>
+
+        </div>
+    </div>
+    <script src="weather.js" defer></script>
+
+</body>
+
+</html>

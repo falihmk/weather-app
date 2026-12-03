@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.main {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.section1 {
+    padding: 12px;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid black;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.section2 {
+    padding: 12px;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid;
+    border-radius: 8px;
+    font-size: 16px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+#cityinput {
+    padding: 12px;
+    width: 300px;
+    border: 1px solid;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#searchbtn {
+    padding: 12px 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#searchbtn:hover {
+    background-color: chartreuse;
+}
+
+#theambtn:hover {
+    background-color: chartreuse;
+}
+
+#theambtn {
+    border-radius: 8px;
+}
+
+.weather-card {
+    background-color: white;
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(5, 5, 5, 0.1);
+    text-align: center;
+}
+
+#favoratbtn:hover {
+    background-color: chartreuse;
+
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-top: 15px;
+
+}
+
+.dark-mode #favorateList {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .weather-card {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .favorites-section {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .weather-card h1,
+.dark-mode .weather-card h2,
+.dark-mode .weather-card p,
+.dark-mode .weather-card span {
+    color: white;
+}
+
+
+#favorateslist p {
+    background-color: #e5e7eb;
+    color: black;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+#refreshbtn {
+    padding: 10px 15px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+#refreshbtn:hover {
+    background-color: chartreuse;
+}
+
+.favorites-section {
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 100%;
+    max-width: 500px;
+    min-height: 150px;
+}
+
+@media (max-width: 600px) {
+    .main {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .searchinput {
+        width: 100%;
+    }
+}
